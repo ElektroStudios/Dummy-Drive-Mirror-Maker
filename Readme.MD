@@ -134,7 +134,8 @@ This work is distributed for educational purposes and without any profit motive.
 This work relies on the following technologies and libraries: 
 
  - [.NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet-framework)
- - [Ookii Dialogs](https://www.ookii.org/software/dialogs/)
+ - [Ookii Dialogs for Windows Forms](https://github.com/ookii-dialogs/ookii-dialogs-winforms) by Sven Groot and the Ookii Dialogs contributors.
+ - [GitHub Invertocat](https://brand.github.com/foundations/logo) — GitHub logo used for the link to this project’s repository.
 
 ## ⚠️ Disclaimer
 
